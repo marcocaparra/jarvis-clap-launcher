@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# Calibração específica de cada máquina — rode --calibrar no novo PC
+clap_profile.json
+
+# Log de runtime
+clap_error.log
